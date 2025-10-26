@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF2F7"/>
+      <stop offset="1" stop-color="#E6EBF2"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBD5E1" stop-opacity="0"/>
+      <stop offset="0.15" stop-color="#CBD5E1" stop-opacity="0.8"/>
+      <stop offset="0.85" stop-color="#CBD5E1" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#CBD5E1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="r">
+      <rect x="0" y="0" width="1200" height="630" rx="24" ry="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#r)">
+    <rect x="0" y="0" width="1200" height="630" fill="url(#g)"/>
+    <!-- декоративные линии -->
+    <g opacity="0.6">
+      <rect x="-300" y="140" width="1800" height="1" fill="url(#line)"/>
+      <rect x="-300" y="280" width="1800" height="1" fill="url(#line)" opacity="0.7"/>
+      <rect x="-300" y="420" width="1800" height="1" fill="url(#line)" opacity="0.5"/>
+      <rect x="-300" y="560" width="1800" height="1" fill="url(#line)" opacity="0.35"/>
+    </g>
+
+    <!-- пиктограмма -->
+    <g transform="translate(540,210)">
+      <rect x="0" y="0" width="120" height="90" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <rect x="12" y="14" width="96" height="12" rx="6" fill="#E2E8F0"/>
+      <rect x="12" y="36" width="72" height="10" rx="5" fill="#E2E8F0"/>
+      <rect x="12" y="54" width="84" height="10" rx="5" fill="#E2E8F0"/>
+    </g>
+
+    <!-- заголовок -->
+    <text x="600" y="380" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="40" fill="#0F172A" opacity="0.9">
+      Новости.ру
+    </text>
+    <text x="600" y="420" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="20" fill="#475569" opacity="0.9">
+      Изображение недоступно
+    </text>
+
+    <!-- рамка -->
+    <rect x="0.5" y="0.5" width="1199" height="629" rx="23.5" ry="23.5" fill="none" stroke="#CBD5E1"/>
+  </g>
+</svg>
